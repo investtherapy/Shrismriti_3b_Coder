@@ -1,1 +1,1 @@
-Build a contact page for Rina Das
+Build a contact page for a tuition teacher named Rina Das. Show her phone number 98765 43210, subjects Maths and Science, and a simple contact form with name and message fields.

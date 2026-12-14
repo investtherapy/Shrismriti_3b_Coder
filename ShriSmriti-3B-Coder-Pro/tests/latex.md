@@ -1,3 +1,3 @@
-# Latex tests
+# LaTeX tests
 
-See README honest results. Fresh test results recorded 13-14 Dec 2026.
+LaTeX was not trained properly in V1 and is a stated V2 limit. It is not a V1 pass claim and not used as a rejection gate for this beta.

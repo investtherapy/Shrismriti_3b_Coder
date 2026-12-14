@@ -1,1 +1,1 @@
-Build a login page with email and password validation
+Build a login page with email and password fields. If the password is shorter than 6 characters, show an error message instead of submitting.

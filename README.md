@@ -1,16 +1,3 @@
----
-license: apache-2.0
-base_model: Qwen/Qwen2.5-Coder-3B
-pipeline_tag: text-generation
-language:
-- en
-tags:
-- gguf
-- offline
-- coding
-- low-end-devices
----
-
 # ShriSmriti Coder 3B
 
 **A free, offline, coding-specialist AI built for low-end devices.**
@@ -95,8 +82,3 @@ Two licences, kept separate so there is no confusion:
 ---
 
 **ShriSmriti — small model, expert coder, your device, offline, free.**
-
-
-## Library
-
-The ShriSmriti-Library (9,685 files) is inside the Lite and Pro model zips on Hugging Face. It is not stored in this GitHub repository, to keep the repo light. Download the zip from Hugging Face to get model, system, interface and library together.

@@ -1,1 +1,1 @@
-Build a calculator page
+Build a simple calculator web page with two number inputs and buttons to add and subtract, showing the result on the page.
