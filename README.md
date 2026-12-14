@@ -81,6 +81,10 @@ Two licences, kept separate so there is no confusion:
 - **Model weights (Hugging Face): Apache License 2.0.** ShriSmriti Coder is a fine-tune of Qwen2.5-Coder-3B by the Qwen team at Alibaba, used under the Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0). ShriSmriti is created by Abhijit Chowdhury.
 - **System code (agent loop, runner, interface, prompt filter, retriever): MIT License**, Copyright (c) 2026 Abhijit Chowdhury. See the LICENSE file in the GitHub repository.
 
+## Library
+
+The ShriSmriti-Library (9,685 files) is inside the Lite and Pro model zips on Hugging Face. It is not stored in this GitHub repository, to keep the repo light. Download a zip from Hugging Face to get the model, system, interface and library together.
+
 ---
 
 **ShriSmriti — small model, expert coder, your device, offline, free.**
