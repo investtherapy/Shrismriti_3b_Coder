@@ -2,15 +2,6 @@ MIT License
 
 Copyright (c) 2026 Abhijit Chowdhury
 
-This licence covers only the ShriSmriti system code in this repository
-(agent loop, runner, interface server, interface page, prompt filter and
-retriever), written by Abhijit Chowdhury.
-
-It does NOT cover the ShriSmriti model weights. The model is a fine-tune
-of Qwen2.5-Coder-3B by the Qwen team at Alibaba and is distributed on
-Hugging Face under the Apache License 2.0:
-https://www.apache.org/licenses/LICENSE-2.0
-
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
