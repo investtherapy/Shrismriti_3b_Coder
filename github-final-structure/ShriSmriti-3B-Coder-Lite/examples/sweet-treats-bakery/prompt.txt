@@ -1,1 +1,0 @@
-Build a landing page for a bakery called Sweet Treats with a hero section, a menu of 3 items with prices, and a footer
