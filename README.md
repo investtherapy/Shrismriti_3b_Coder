@@ -58,6 +58,8 @@ Report bug, wrong code, slow answer, missing feature, wrong identity, invented d
 
 ShriSmriti Coder V1 is a one-person project by Abhijit Chowdhury, built on a low-end laptop and phone with free tools. Your support will help continue building, testing and improving upcoming projects. Support is optional. First use the model, check honest results, and support only if it truly helps you.
 
+Support: https://paypal.me/abhijitchowdhury013
+
 ---
 
 ## Disclaimer — please read this first
