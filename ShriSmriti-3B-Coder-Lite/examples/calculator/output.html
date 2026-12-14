@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Simple Calculator</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 0; padding: 30px; background: #f7f7f7; color: #222; text-align: center; }
+h1 { color: #1a3a5c; }
+button { background: #1a3a5c; color: white; border: none; padding: 12px 20px; font-size: 16px; border-radius: 6px; cursor: pointer; margin: 4px; }
+input, select { padding: 10px; font-size: 15px; margin: 4px; border: 1px solid #ccc; border-radius: 6px; }
+.box { background: white; border: 1px solid #ddd; border-radius: 10px; padding: 20px; max-width: 560px; margin: 20px auto; }
+</style>
+</head>
+<body>
+<h1>Simple Calculator</h1>
+<div class="box">
+<input type="number" id="num1" placeholder="First number">
+<input type="number" id="num2" placeholder="Second number">
+<br>
+<button onclick="calculate('add')">Add</button>
+<button onclick="calculate('subtract')">Subtract</button>
+<p id="result">Result will be shown here</p>
+</div>
+<script>
+function calculate(operand) {
+  var a = parseFloat(document.getElementById('num1').value);
+  var b = parseFloat(document.getElementById('num2').value);
+  var out;
+  if (operand === 'add') {
+    out = a + b;
+  } else if (operand === 'subtract') {
+    out = a - b;
+  }
+  document.getElementById('result').textContent = 'Result: ' + out;
+}
+</script>
+</body>
+</html>

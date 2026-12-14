@@ -1,0 +1,1 @@
+Build a landing page for a bakery called AK Bakery with a hero section, a menu of 3 items with prices, and a footer
