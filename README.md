@@ -88,3 +88,19 @@ The ShriSmriti-Library (9,685 files) is inside the Lite and Pro model zips on Hu
 ---
 
 **ShriSmriti — small model, expert coder, your device, offline, free.**
+
+
+## Project structure
+
+```
+shrismriti_3b_Coder/
+├── ShriSmriti-3B-Coder-Lite/  # Lite README, model card, tests, examples
+├── ShriSmriti-3B-Coder-Pro/   # Pro README, model card, tests, examples
+├── scripts/                   # Agent loop, runner, interface, retriever
+├── docs/                      # Roadmap, training, quantization, phone test
+├── CONTRIBUTING.md
+├── SECURITY.md
+├── CHANGELOG.md
+├── LICENSE
+└── README.md
+```
