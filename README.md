@@ -20,6 +20,8 @@ Created by **Abhijit Chowdhury**.
 
 Built with Qwen.
 
+Free for non-commercial research and evaluation only.
+
 ShriSmriti Coder runs on a normal **4GB laptop and an Android phone, offline, with no internet, no API key, and no subscription after download.**
 
 > Big models need data centres. ShriSmriti proves a small expert can do the job on the device you already own.
