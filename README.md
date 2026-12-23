@@ -1,3 +1,17 @@
+---
+license: other
+license_name: qwen-research
+base_model: Qwen/Qwen2.5-Coder-3B
+pipeline_tag: text-generation
+language:
+- en
+tags:
+- gguf
+- offline
+- coding
+- low-end-devices
+---
+
 # ShriSmriti Coder 3B
 
 **A free, offline, coding-specialist AI built for low-end devices.**
@@ -17,12 +31,12 @@ ShriSmriti Coder runs on a normal **4GB laptop and an Android phone, offline, wi
 | **ShriSmriti 3B Coder Lite** | 129/194 | 1,929,901,376 bytes | Smaller, faster, 4GB RAM first choice |
 | **ShriSmriti 3B Coder Pro** | 133/194 | 2,185,153,920 bytes | Stronger, larger, slower on low-end devices |
 
-Download from Hugging Face (model zips are not in this GitHub repo):
+Download the model zips from this Hugging Face repository:
 
 - Lite (1.8 GB zip, first choice for 4GB RAM): https://huggingface.co/investtherapy/shrismriti_3b_Coder/resolve/main/ShriSmriti-3B-Coder-Lite.zip
 - Pro (2.0 GB zip, stronger, larger): https://huggingface.co/investtherapy/shrismriti_3b_Coder/resolve/main/ShriSmriti-3B-Coder-Pro.zip
 
-Each zip has its own model, ShriSmriti system, interface and README with a step-by-step guide. This GitHub repo holds the system/interface code (Lite defaults; Pro users should use the Pro zip, or pass `--model ShriSmriti-3B-Coder-Pro-Q4_K_M.gguf`).
+Each zip has its own model, ShriSmriti system, interface, ShriSmriti-Library and README with a step-by-step guide. The system/interface code, tests and examples are also on GitHub: https://github.com/investtherapy/shrismriti_3b_Coder (the library is inside the zips here, not on GitHub, to keep that repo light).
 
 ---
 
@@ -78,29 +92,9 @@ Support: https://paypal.me/abhijitchowdhury013
 
 Two licences, kept separate so there is no confusion:
 
-- **Model weights (Hugging Face): Apache License 2.0.** ShriSmriti Coder is a fine-tune of Qwen2.5-Coder-3B by the Qwen team at Alibaba, used under the Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0). ShriSmriti is created by Abhijit Chowdhury.
+- **Model weights (Hugging Face): Qwen Research License Agreement.** ShriSmriti Coder is a fine-tune of Qwen2.5-Coder-3B by the Qwen team at Alibaba. The weights remain subject to the Qwen Research License Agreement: non-commercial research and evaluation use only; commercial use requires a separate license from Alibaba Cloud; redistribution must include the agreement, attribution, and modification notices. ShriSmriti is created by Abhijit Chowdhury.
 - **System code (agent loop, runner, interface, prompt filter, retriever): MIT License**, Copyright (c) 2026 Abhijit Chowdhury. See the LICENSE file in the GitHub repository.
-
-## Library
-
-The ShriSmriti-Library (9,685 files) is inside the Lite and Pro model zips on Hugging Face. It is not stored in this GitHub repository, to keep the repo light. Download a zip from Hugging Face to get the model, system, interface and library together.
 
 ---
 
 **ShriSmriti — small model, expert coder, your device, offline, free.**
-
-
-## Project structure
-
-```
-shrismriti_3b_Coder/
-├── ShriSmriti-3B-Coder-Lite/  # Lite README, model card, tests, examples
-├── ShriSmriti-3B-Coder-Pro/   # Pro README, model card, tests, examples
-├── scripts/                   # Agent loop, runner, interface, retriever
-├── docs/                      # Roadmap, training, quantization, phone test
-├── CONTRIBUTING.md
-├── SECURITY.md
-├── CHANGELOG.md
-├── LICENSE
-└── README.md
-```
