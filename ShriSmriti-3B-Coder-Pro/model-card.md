@@ -2,7 +2,8 @@
 
 - Creator: Abhijit Chowdhury
 - Base model: Qwen2.5-Coder-3B (Qwen team, Alibaba), fine-tuned
-- Model licence: Apache License 2.0 (see Hugging Face). The MIT LICENSE in this repo covers only the system code.
+- Model licence: Qwen Research License Agreement (non-commercial research and evaluation use only; commercial use requires a separate license from Alibaba Cloud). The MIT LICENSE in this repo covers only the system code.
+- Built with Qwen.
 - Format: GGUF Q4_K_M, runs offline with llama.cpp
 - File: ShriSmriti-3B-Coder-Pro-Q4_K_M.gguf
 - Size: 2,185,153,920 bytes
