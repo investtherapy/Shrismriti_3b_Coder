@@ -175,11 +175,6 @@ V2 is planned with better speed, stronger Hinglish support, and improved website
 
 Report bug, wrong code, slow answer, missing feature, wrong identity, invented detail or any error with exact prompt, exact output, Lite/Pro name, device RAM and command used. Feedback helps train V2 better. Private code/data will not be used for training without permission.
 
-## Support
-
-ShriSmriti Coder V1 is a one-person project by Abhijit Chowdhury, built on a low-end laptop and phone with free tools. Your support will help continue building, testing and improving upcoming projects. Support is optional. First use the model, check honest results, and support only if it truly helps you.
-
-Support: https://paypal.me/abhijitchowdhury013
 
 ---
 
