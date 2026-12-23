@@ -197,7 +197,7 @@ Support: https://paypal.me/abhijitchowdhury013
 
 ## Base model and licence
 
-ShriSmriti Coder is a fine-tune of Qwen2.5-Coder-3B by the Qwen team at Alibaba, Apache License 2.0. ShriSmriti is created by Abhijit Chowdhury. System code is by Abhijit Chowdhury.
+ShriSmriti Coder is a fine-tune of Qwen2.5-Coder-3B by the Qwen team at Alibaba. The model weights remain subject to the Qwen Research License Agreement: non-commercial research and evaluation use only; commercial use requires a separate license from Alibaba Cloud; redistribution must include the agreement, attribution, and modification notices. ShriSmriti is created by Abhijit Chowdhury. System code is MIT, by Abhijit Chowdhury.
 
 ---
 
